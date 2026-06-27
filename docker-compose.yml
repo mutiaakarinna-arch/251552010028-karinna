@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  web-profil:
+    build: .
+    image: karinna04/251552010028-karinna:latest
+    container_name: web_mutia_container
+    ports:
+      - "8098:80"
+    restart: always
